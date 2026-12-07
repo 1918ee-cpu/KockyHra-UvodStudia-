@@ -5,7 +5,7 @@ import java.util.Random;
  * Trieda reprezentuje logiku hádzania dvoch kociek a hľadania zhody
  * so zvolenými cieľovými hodnotami.
  * 
- * @author Člen tímu (základná logika)
+ * @author Juraj Javor (základná logika)
  * @author Adam Michalička (ladenie, zapúzdrenie a gettery)
  */
 public class HraKocky {
