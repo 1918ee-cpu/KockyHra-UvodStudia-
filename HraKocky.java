@@ -1,15 +1,22 @@
-//spolupraca spolu s AI
+// spolupraca spolu s AI
 import java.util.Random;
 
+/**
+ * Trieda reprezentuje logiku hádzania dvoch kociek a hľadania zhody
+ * so zvolenými cieľovými hodnotami.
+ * 
+ * @author Člen tímu (základná logika)
+ * @author Adam Michalička (ladenie, zapúzdrenie a gettery)
+ */
 public class HraKocky {
+    // Zmena atribútov na private kvôli zapúzdreniu 
+    private int cielovaKocka1 = 1;
+    private int cielovaKocka2 = 1;
+    private int hodenaKocka1 = 1;
+    private int hodenaKocka2 = 1;
 
-    int cielovaKocka1 = 1;
-    int cielovaKocka2 = 1;
-    int hodenaKocka1 = 1;
-    int hodenaKocka2 = 1;
-
-    int pocetHodov = 0;
-    Random nahoda = new Random();
+    private int pocetHodov = 0;
+    private Random nahoda = new Random();
 
     // Nastavenie a overenie cieľových hodnôt kociek (1 až 6)
     public boolean nastavHodnoty(int cislo1, int cislo2) {
@@ -41,6 +48,33 @@ public class HraKocky {
             hodKockami();
         } while (!jeZhoda());
 
+        return pocetHodov;
+    }
+
+    // --- Doplnené gettery pre grafické rozhranie a testovanie 
+
+    // Vráti cieľovú hodnotu prvej kocky
+    public int getCielovaKocka1() {
+        return cielovaKocka1;
+    }
+
+    // Vráti cieľovú hodnotu druhej kocky
+    public int getCielovaKocka2() {
+        return cielovaKocka2;
+    }
+
+    // Vráti hodenú hodnotu prvej kocky
+    public int getHodenaKocka1() {
+        return hodenaKocka1;
+    }
+
+    // Vráti hodenú hodnotu druhej kocky
+    public int getHodenaKocka2() {
+        return hodenaKocka2;
+    }
+
+    // Vráti celkový počet hodov
+    public int getPocetHodov() {
         return pocetHodov;
     }
 }
