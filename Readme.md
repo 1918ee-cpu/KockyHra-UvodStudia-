@@ -1,1 +1,0 @@
-OknoHry.java: hlavné grafické okno, obsahuje zelenú hraciu plochu, stavový riadok s počtom hodov a 3 tlačidlá (1. Zobraziť kocky, 2. Nastaviť hodnoty, 3. Hádzať kocky).
