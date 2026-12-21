@@ -1,0 +1,1 @@
+Main.java: hlavný súbor, ktorý spúšťa celú hru a otvorí jej okno na obrazovke.
