@@ -1,0 +1,1 @@
+HraKocky.java: hlavná logika hry – nastavuje a overuje cieľové hodnoty (1 až 6), generuje náhodné hody, počíta počet hodov a kontroluje zhodu. Metódy ulozNastavenia() a nacitajNastavenia() automaticky zapisujú a čítajú posledné zvolené hodnoty zo súboru nastavenia.txt
